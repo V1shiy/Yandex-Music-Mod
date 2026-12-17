@@ -4,6 +4,14 @@
 Заменяет оболочку Electron: фронтенд Яндекс Музыки (статика из `resources/app.asar`) отдаётся из WebView2
 по адресу `https://music-application.localhost/` через `WebResourceRequested`.
 
+## Скачать
+
+Готовые сборки: [Releases](https://github.com/V1shiy/Yandex-Music-Mod/releases) →
+`yandex-music-rs-5.113.2-win64.zip` — самодостаточный архив (`yandex-music-rs.exe` +
+`WebView2Loader.dll` + `resources\app.asar`): распаковать в любую папку и запустить
+`yandex-music-rs.exe`. Если YandexMusicMod уже установлен, достаточно `yandex-music-rs.exe` +
+`WebView2Loader.dll` — `app.asar` подхватится из `%LOCALAPPDATA%\Programs\YandexMusicMod\resources\app.asar`.
+
 ## Устройство
 
 - `src/asar.rs` — memory-mapped чтение `app.asar` (Next.js static export), роутинг запросов, подмена

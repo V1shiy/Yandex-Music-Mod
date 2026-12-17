@@ -44,4 +44,7 @@
 
 [![ds](https://github.com/user-attachments/assets/31ea9ce3-b604-4548-91cf-1bf98d2bdd93)](https://discord.gg/4nK7nk2sY8)
 
+## 🦀 Rust-версия (нативный клиент)
 
+В папке [`yandex-music-rs/`](./yandex-music-rs) — нативная оболочка на Rust + Win32 + WebView2 (без Electron) с тем же обходом Плюса.
+Готовые сборки: [Releases](https://github.com/V1shiy/Yandex-Music-Mod/releases) → `yandex-music-rs-5.113.2-win64.zip` (распаковать и запустить `yandex-music-rs.exe`).
