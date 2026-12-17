@@ -44,7 +44,8 @@
 
 [![ds](https://github.com/user-attachments/assets/31ea9ce3-b604-4548-91cf-1bf98d2bdd93)](https://discord.gg/4nK7nk2sY8)
 
-## 🦀 Rust-версия (нативный клиент)
+## 🦀 Rust-версия (нативный клиент) — ~5 МБ вместо ~500 МБ
 
 В папке [`yandex-music-rs/`](./yandex-music-rs) — нативная оболочка на Rust + Win32 + WebView2 (без Electron) с тем же обходом Плюса.
+**Один exe на 0.9 МБ вместо Electron: процесс хоста в простое — ~5 МБ (private bytes), Electron-обёртка — 330 МБ сразу после старта и ~500 МБ в работе** (страницу рендерит системный WebView2 Runtime, уже входящий в Windows — без бандла Node/Chromium в комплекте).
 Готовые сборки: [Releases](https://github.com/V1shiy/Yandex-Music-Mod/releases) → `yandex-music-rs-5.113.2-win64.zip` (распаковать и запустить `yandex-music-rs.exe`).

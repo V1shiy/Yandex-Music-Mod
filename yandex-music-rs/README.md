@@ -1,5 +1,10 @@
 # yandex-music-rs
 
+**Яндекс Музыка на Rust: ~5 МБ вместо ~500 МБ.** Один нативный exe на 0.9 МБ вместо Electron (Node.js +
+Chromium + 3–5 процессов): процесс хоста в простое занимает ~5 МБ (private bytes, ~39 МБ working set),
+Electron-версия мода — 330 МБ сразу после старта и ~500 МБ в работе. Страницу рендерит системный
+WebView2 Runtime, уже входящий в Windows, — без бандла Electron/Node в комплекте.
+
 Нативный десктоп-клиент **Яндекс Музыки** на **Rust + Win32 FFI + WebView2 COM** без внешних crates (только `std`).
 Заменяет оболочку Electron: фронтенд Яндекс Музыки (статика из `resources/app.asar`) отдаётся из WebView2
 по адресу `https://music-application.localhost/` через `WebResourceRequested`.
