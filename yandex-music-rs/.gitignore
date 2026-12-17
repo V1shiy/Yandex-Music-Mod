@@ -1,0 +1,9 @@
+# Build artifacts
+/target/
+
+# Old / backup binaries and logs
+*.old
+*.log
+
+# Built binaries (they embed the HMAC key compiled from YM_HMAC_SECRET; publish via GitHub Releases)
+/dist/

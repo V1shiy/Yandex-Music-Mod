@@ -1,0 +1,12 @@
+[package]
+name = "yandex-music-rs"
+version = "5.113.2"
+edition = "2021"
+description = "Lightweight zero-dependency native Rust + Win32 + WebView2 desktop host for Yandex Music"
+build = "build.rs"
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+strip = true
+codegen-units = 1
